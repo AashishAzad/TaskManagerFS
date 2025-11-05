@@ -1,0 +1,20 @@
+# === FLUTTER ===
+frontend/.dart_tool/
+frontend/.idea/
+frontend/.vscode/
+frontend/build/
+frontend/ios/Pods/
+frontend/.flutter-plugins
+frontend/.flutter-plugins-dependencies
+frontend/pubspec.lock
+
+# === NODE.JS ===
+backend/node_modules/
+backend/.env
+backend/package-lock.json
+
+# === SYSTEM / EDITOR FILES ===
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
